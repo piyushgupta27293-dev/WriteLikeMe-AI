@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>WriteLikeMe AI</title>
   <link rel="stylesheet" href="css/style.css?v=hidden-fix">
 </head>
+
 <body>
   <div class="app-shell">
     <aside class="sidebar">
@@ -20,7 +22,10 @@
         <a href="settings.html"><span>⚙</span> Settings</a>
       </nav>
       <div class="sidebar-bottom">
-        <div class="user-mini"><div class="avatar account-avatar">WL</div><div><strong class="account-name">Guest</strong><small>Student</small></div></div>
+        <div class="user-mini">
+          <div class="avatar account-avatar">WL</div>
+          <div><strong class="account-name">Guest</strong><small>Student</small></div>
+        </div>
         <a class="logout auth-link" href="login.html">↪ Sign in</a>
       </div>
     </aside>
@@ -39,7 +44,8 @@
         <i>→</i>
         <div class="step"><b>♧</b><span><strong>2</strong> AI Learns<br><small>Your Style</small></span></div>
         <i>→</i>
-        <div class="step"><b>✎</b><span><strong>3</strong> Enter Your Text<br><small>(Assignment / Letter)</small></span></div>
+        <div class="step"><b>✎</b><span><strong>3</strong> Enter Your Text<br><small>(Assignment /
+              Letter)</small></span></div>
         <i>→</i>
         <div class="step"><b>▤</b><span><strong>4</strong> Get Handwritten<br><small>Output</small></span></div>
       </div>
@@ -83,7 +89,11 @@ more in less time.</textarea>
         </article>
 
         <article class="panel output-panel">
-          <div class="panel-heading"><h2>3. Your Handwritten Output</h2><div><button class="mini-btn" id="downloadPdf">⬇ Download PDF</button><button class="mini-btn" id="downloadPng">▣ Download PNG</button></div></div>
+          <div class="panel-heading">
+            <h2>3. Your Handwritten Output</h2>
+            <div><button class="mini-btn" id="downloadPdf">⬇ Download PDF</button><button class="mini-btn"
+                id="downloadPng">▣ Download PNG</button></div>
+          </div>
           <canvas id="outputCanvas" width="900" height="650"></canvas>
           <div class="output-footer" id="history"><span class="status-dot">✓</span> Ready to preview and download</div>
         </article>
@@ -99,5 +109,5 @@ more in less time.</textarea>
   </div>
   <script src="js/app.js?v=account-host-fix-1"></script>
 </body>
-</html>
-<script src="js/install.js"></script>
+
+</html><button id="installApp">?? Install App</button>
