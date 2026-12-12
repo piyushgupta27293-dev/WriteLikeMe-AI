@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WriteLikeMe AI</title>
+  <link rel="stylesheet" href="css/style.css?v=hidden-fix">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html" aria-label="WriteLikeMe AI home">
+        <div class="brand-mark">✎</div>
+        <div><strong>WriteLikeMe <span>AI</span></strong><small>Your Handwriting<br>AI Power</small></div>
+      </a>
+      <nav class="side-nav">
+        <a class="active" href="index.html"><span>⌂</span> Home</a>
+        <a href="profile.html"><span>♟</span> My Profile</a>
+        <a href="assignment.html#documents"><span>◷</span> My History</a>
+        <a href="settings.html"><span>⚙</span> Settings</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-mini"><div class="avatar account-avatar">WL</div><div><strong class="account-name">Guest</strong><small>Student</small></div></div>
+        <a class="logout auth-link" href="login.html">↪ Sign in</a>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <h1>WriteLike<span>Me AI</span></h1>
+          <p><em>AI-Powered Handwriting Recognition &amp; Replication System</em></p>
+        </div>
+        <a class="profile-chip" href="profile.html">♙ <strong class="account-name">Guest</strong><b>⌄</b></a>
+      </header>
+
+      <div class="step-strip">
+        <div class="step"><b>☁</b><span><strong>1</strong> Upload Sample<br><small>(A-Z, Words)</small></span></div>
+        <i>→</i>
+        <div class="step"><b>♧</b><span><strong>2</strong> AI Learns<br><small>Your Style</small></span></div>
+        <i>→</i>
+        <div class="step"><b>✎</b><span><strong>3</strong> Enter Your Text<br><small>(Assignment / Letter)</small></span></div>
+        <i>→</i>
+        <div class="step"><b>▤</b><span><strong>4</strong> Get Handwritten<br><small>Output</small></span></div>
+      </div>
+
+      <section class="workspace-grid">
+        <article class="panel upload-panel" id="profile">
+          <h2>1. Upload Your Handwriting Sample</h2>
+          <p>Upload a clear image of your handwritten page<br>(with A-Z, words and sentences).</p>
+          <label class="sample-box" for="sampleInput">
+            <img id="samplePreview" src="" alt="" hidden>
+            <div id="samplePlaceholder" class="sample-lines">
+              <span><i>Aa</i> <i>Bb</i> <i>Cc</i> <i>Dd</i> <i>Ee</i> <i>Ff</i> <i>Gg</i></span>
+              <span><i>Hh</i> <i>Ii</i> <i>Jj</i> <i>Kk</i> <i>Ll</i> <i>Mm</i> <i>Nn</i></span>
+              <span><i>Oo</i> <i>Pp</i> <i>Qq</i> <i>Rr</i> <i>Ss</i> <i>Tt</i> <i>Uu</i></span>
+              <span><i>Vv</i> <i>Ww</i> <i>Xx</i> <i>Yy</i> <i>Zz</i></span>
+              <hr>
+              <span class="sentence"><i>My name is Piyush Gupta.</i></span>
+              <span class="sentence"><i>I love coding and technology.</i></span>
+            </div>
+          </label>
+          <input type="file" id="sampleInput" accept="image/*" hidden>
+          <button class="secondary-btn" type="button" id="chooseSample">⌃ Choose Image</button>
+          <small class="file-name" id="sampleStatus">(JPG, PNG)</small>
+        </article>
+
+        <article class="panel text-panel">
+          <h2>2. Enter Your Text</h2>
+          <p>Type the content you want to write<br>(Assignment, Letter, Paragraph etc.)</p>
+          <textarea id="assignmentText" maxlength="20000">Technology is the key to a better future.
+It helps us to learn, work and grow.
+With the help of AI, we can achieve
+more in less time.</textarea>
+          <div class="text-options">
+            <span>Page Style:</span>
+            <label><input type="radio" name="style" value="ruled" checked> Ruled</label>
+            <label><input type="radio" name="style" value="plain"> Plain</label>
+            <label><input type="radio" name="style" value="margins"> Margins</label>
+          </div>
+          <button class="primary-btn" id="generateBtn">✦ Generate Handwritten Page</button>
+          <a class="secondary-link studio-link" href="preview.html">Open full preview</a>
+        </article>
+
+        <article class="panel output-panel">
+          <div class="panel-heading"><h2>3. Your Handwritten Output</h2><div><button class="mini-btn" id="downloadPdf">⬇ Download PDF</button><button class="mini-btn" id="downloadPng">▣ Download PNG</button></div></div>
+          <canvas id="outputCanvas" width="900" height="650"></canvas>
+          <div class="output-footer" id="history"><span class="status-dot">✓</span> Ready to preview and download</div>
+        </article>
+      </section>
+
+      <footer class="trust-row">
+        <div><b>▱</b><span><strong>100% Secure</strong><small>Your Data is Safe</small></span></div>
+        <div><b>ϟ</b><span><strong>Fast &amp; Accurate</strong><small>AI Processing</small></span></div>
+        <div><b>▰</b><span><strong>Your Style, Your Control</strong><small>Personalized Results</small></span></div>
+        <div><b>♡</b><span><strong>Made with ♥</strong><small>for Developers &amp; Students</small></span></div>
+      </footer>
+    </main>
+  </div>
+  <script src="js/app.js?v=account-host-fix-1"></script>
+</body>
+</html>

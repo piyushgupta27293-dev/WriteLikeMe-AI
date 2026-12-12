@@ -1,0 +1,12 @@
+backend/data/
+backend/target/
+ai-engine/__pycache__/
+ai-engine/tests/__pycache__/
+ai-engine/generated/*
+!ai-engine/generated/.gitkeep
+uploads/handwriting/*
+!uploads/handwriting/.gitkeep
+uploads/college-pages/*
+!uploads/college-pages/.gitkeep
+uploads/assignments/*
+!uploads/assignments/.gitkeep

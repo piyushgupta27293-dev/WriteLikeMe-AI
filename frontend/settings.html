@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - WriteLikeMe AI</title>
+  <link rel="stylesheet" href="css/style.css?v=hidden-fix">
+</head>
+<body class="utility-page">
+  <main class="utility-shell">
+    <header class="utility-header"><a href="dashboard.html">← Dashboard</a><h1>Settings</h1><a href="profile.html">My profile</a></header>
+    <section class="panel utility-card settings-card">
+      <h2>Appearance</h2>
+      <p>Choose the theme you want to use. Your choice is saved on this browser.</p>
+      <div class="theme-options" role="group" aria-label="Color theme">
+        <button type="button" class="theme-choice" data-theme-choice="dark">☾ &nbsp; Dark mode</button>
+        <button type="button" class="theme-choice" data-theme-choice="light">☼ &nbsp; Light mode</button>
+      </div>
+      <p class="utility-status" id="themeStatus" role="status"></p>
+      <hr>
+      <h2>Account</h2>
+      <p>Update your name, photo, phone number, and links from your profile page.</p>
+      <div class="utility-actions">
+        <a class="secondary-link" href="profile.html">Edit profile</a>
+        <a class="secondary-link" href="login.html" id="settingsAuthLink">Sign in / create account</a>
+        <button class="mini-btn" id="logoutButton" type="button" hidden>Sign out</button>
+      </div>
+    </section>
+  </main>
+  <script src="js/app.js?v=account-host-fix-1"></script>
+</body>
+</html>

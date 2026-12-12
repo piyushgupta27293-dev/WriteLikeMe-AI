@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment Dashboard - WriteLikeMe AI</title>
+  <link rel="stylesheet" href="css/style.css?v=hidden-fix">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><div class="brand-mark">✎</div><div><strong>WriteLikeMe <span>AI</span></strong><small>Your Handwriting<br>AI Power</small></div></a>
+      <nav class="side-nav">
+        <a class="active" href="dashboard.html"><span>⌂</span> Dashboard</a>
+        <a href="handwriting.html"><span>✎</span> My Handwriting</a>
+        <a href="college-page.html"><span>▤</span> College Page Scanner</a>
+        <a href="#create"><span>✣</span> Create Assignment</a>
+        <a href="#documents"><span>▣</span> My Documents</a>
+        <a href="profile.html"><span>♟</span> Profile</a>
+        <a href="settings.html"><span>⚙</span> Settings</a>
+      </nav>
+      <div class="promo-card"><b>🎓</b><strong>Smart Assignment<br>Generator</strong><small>Powered by AI</small></div>
+      <div class="sidebar-bottom"><div class="user-mini"><div class="avatar account-avatar">WL</div><div><strong class="account-name">Guest</strong><small>Student</small></div></div><a class="logout auth-link" href="login.html">↪ Sign in</a></div>
+    </aside>
+
+    <main class="main-area assignment-main">
+      <header class="assignment-top"><div><h1>Welcome back, <span id="welcomeName">Guest</span> 👋</h1><p>Create handwritten assignments with your own style!</p></div><a class="ai-btn" href="login.html">✣ &nbsp; AI Handwriting Studio</a></header>
+      <div class="progress-steps">
+        <div><b>1</b><span>▧<br>Upload Handwriting<br>Sample</span></div><i>→</i>
+        <div><b>2</b><span>▤<br>Upload College<br>Page</span></div><i>→</i>
+        <div><b>3</b><span>✎<br>Enter Assignment<br>Content</span></div><i>→</i>
+        <div><b>4</b><span>◉<br>Generate &amp; Preview</span></div>
+      </div>
+
+      <section class="assignment-grid">
+        <article class="panel assignment-card" id="create">
+          <h2>✎ &nbsp; My Handwriting Profile <span class="ready">✓ Sample Ready</span></h2>
+          <label class="assignment-sample" for="assignmentSample">
+            <img id="assignmentSamplePreview" hidden alt="">
+            <div id="assignmentSamplePlaceholder">
+              <div><i>Aa Bb Cc Dd Ee Ff Gg</i><i>Hh Ii Jj Kk Ll Mm Nn</i><i>Oo Pp Qq Rr Ss Tt Uu</i><i>Vv Ww Xx Yy Zz</i></div>
+              <hr><p><i>My name is Piyush Gupta.</i><i>I love coding and technology.</i></p>
+            </div>
+          </label>
+          <input type="file" id="assignmentSample" accept="image/*" hidden>
+          <button class="view-btn" id="viewSample">⊙ &nbsp; View Sample</button>
+        </article>
+
+        <article class="panel assignment-card">
+          <h2>▤ &nbsp; College Page Template <span class="ready">✓ Layout Detected</span></h2>
+          <label class="college-template" for="collegeUpload">
+            <img id="collegePreview" hidden alt="">
+            <div id="collegePlaceholder" class="college-sheet">
+              <div class="college-head"><div class="crest">SISTec</div><div><strong>SISTec-GN</strong><small>Sagar Group of Institutions</small></div><div class="crest">RGPV</div></div>
+              <div class="college-fields"><div><b>Student Name :</b> <span></span><b>Enrollment No. :</b> <span></span></div><div><b>Subject :</b> <span></span><b>Semester :</b> <span></span></div><div><b>Assignment No. :</b> <span></span><b>Date :</b> <span></span></div></div>
+              <strong class="assignment-title">Assignment</strong>
+              <div class="college-lines"></div>
+            </div>
+          </label>
+          <input type="file" id="collegeUpload" accept="image/*" hidden>
+          <button class="upload-btn" id="uploadCollege">⌃ &nbsp; Upload College Page</button>
+        </article>
+
+        <article class="panel assignment-card content-card">
+          <h2>✎ &nbsp; Assignment Content</h2>
+          <div class="page-style">Page Style: <label><input type="radio" name="assignmentStyle" value="ruled" checked> Ruled</label><label><input type="radio" name="assignmentStyle" value="plain"> Plain</label><label><input type="radio" name="assignmentStyle" value="college"> College Template</label></div>
+          <textarea id="collegeText" maxlength="20000">Computer Networks is an essential part of modern technology. It helps us to connect, communicate and share data across the world. With the help of networking, we can access information quickly and securely.</textarea>
+          <small><span id="charCount">156</span> / 20000</small>
+          <button class="generate-btn" id="collegeGenerate">✦ &nbsp; Generate Handwritten Pages</button>
+        </article>
+
+        <article class="panel preview-card" id="documents">
+          <div class="preview-heading"><h2>◉ &nbsp; Generated Preview</h2><div><a class="mini-btn" href="preview.html">▣ Full Preview</a><button class="mini-btn" id="assignmentPreviewPdf">Preview PDF</button><button class="mini-btn" id="assignmentDownload">⬇ Download PDF</button></div></div>
+          <div class="preview-pages">
+            <canvas id="collegePreviewCanvas" width="760" height="520"></canvas>
+            <canvas id="writingPreviewCanvas" width="760" height="520"></canvas>
+          </div>
+          <p class="layout-status">✓ Template layout detected • Writing area confirmed</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="js/app.js?v=account-host-fix-1"></script>
+</body>
+</html>

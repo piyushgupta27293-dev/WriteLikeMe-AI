@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Handwriting - WriteLikeMe AI</title>
+  <link rel="stylesheet" href="css/style.css?v=hidden-fix">
+</head>
+<body class="utility-page">
+  <main class="utility-shell">
+    <header class="utility-header"><a href="assignment.html">← Dashboard</a><h1>My Handwriting Profile</h1></header>
+    <section class="panel utility-card">
+      <h2>Upload a handwriting sample</h2>
+      <p>For best results, use a well-lit, straight photo with lowercase and uppercase A-Z, numbers, and a few full sentences.</p>
+      <label class="utility-drop" for="profileUpload">
+        <img id="profilePreview" alt="Handwriting sample preview" hidden>
+        <span id="profilePlaceholder">Choose a clear JPG, PNG, WEBP, or PDF sample</span>
+      </label>
+      <input id="profileUpload" type="file" accept="image/*,application/pdf" hidden>
+      <div class="utility-actions">
+        <button class="primary-btn" id="profileChoose" type="button">Choose sample</button>
+        <a class="secondary-link" href="assignment.html">Continue to assignment</a>
+      </div>
+      <p id="profileStatus" class="utility-status" role="status">No sample uploaded yet.</p>
+      <p class="prototype-note">This prototype stores the sample and creates a cursive-font preview. Personalized handwriting training is not implemented yet.</p>
+    </section>
+  </main>
+  <script src="js/app.js?v=account-host-fix-1"></script>
+</body>
+</html>

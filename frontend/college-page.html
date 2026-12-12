@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Page Scanner - WriteLikeMe AI</title>
+  <link rel="stylesheet" href="css/style.css?v=hidden-fix">
+</head>
+<body class="utility-page">
+  <main class="utility-shell">
+    <header class="utility-header"><a href="assignment.html">← Dashboard</a><h1>College Page Scanner</h1></header>
+    <section class="panel utility-card">
+      <h2>Upload a college page template</h2>
+      <p>Upload a clear photo. The scanner provides a rough writable-area estimate; check and adjust it before using the template.</p>
+      <label class="utility-drop" for="templateUpload">
+        <img id="templatePreview" alt="College page preview" hidden>
+        <span id="templatePlaceholder">Choose a JPG, PNG, WEBP, or PDF college page</span>
+        <div id="areaOverlay" aria-label="Adjustable writing area"></div>
+      </label>
+      <input id="templateUpload" type="file" accept="image/*,application/pdf" hidden>
+      <div class="area-controls">
+        <label>Left margin <input type="range" id="areaLeft" min="0" max="40" value="10"><output id="areaLeftValue">10%</output></label>
+        <label>Top <input type="range" id="areaTop" min="0" max="50" value="18"><output id="areaTopValue">18%</output></label>
+        <label>Right margin <input type="range" id="areaRight" min="60" max="100" value="90"><output id="areaRightValue">90%</output></label>
+        <label>Bottom <input type="range" id="areaBottom" min="50" max="100" value="94"><output id="areaBottomValue">94%</output></label>
+      </div>
+      <div class="utility-actions">
+        <button class="primary-btn" id="templateChoose" type="button">Choose page</button>
+        <a class="secondary-link" href="assignment.html">Continue to assignment</a>
+      </div>
+      <p id="templateStatus" class="utility-status" role="status">No template uploaded yet.</p>
+    </section>
+  </main>
+  <script src="js/app.js?v=account-host-fix-1"></script>
+</body>
+</html>

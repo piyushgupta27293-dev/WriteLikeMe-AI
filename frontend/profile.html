@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - WriteLikeMe AI</title>
+  <link rel="stylesheet" href="css/style.css?v=hidden-fix">
+</head>
+<body class="utility-page">
+  <main class="utility-shell">
+    <header class="utility-header"><a href="dashboard.html">← Dashboard</a><h1>My Profile</h1><a href="settings.html">Settings</a></header>
+    <section class="panel utility-card profile-card">
+      <div class="profile-photo-wrap">
+        <img id="profilePhotoPreview" alt="Profile photo" hidden>
+        <div id="profileInitials" class="profile-initials">WL</div>
+      </div>
+      <label class="photo-picker">Profile photo (PNG or JPG, max 3 MB)
+        <input id="profilePhotoInput" type="file" accept="image/png,image/jpeg">
+      </label>
+      <button class="mini-btn" id="uploadProfilePhoto" type="button">Upload photo</button>
+      <form id="profileForm" class="profile-form">
+        <label>Full name<input id="profileName" name="name" required maxlength="100"></label>
+        <label>Email<input id="profileEmail" name="email" type="email" readonly></label>
+        <label>Phone number<input id="profilePhone" name="phone" type="tel" maxlength="30"></label>
+        <label>Website / portfolio<input id="profileWebsite" name="website" type="url" placeholder="https://example.com" maxlength="300"></label>
+        <label>LinkedIn<input id="profileLinkedIn" name="linkedinUrl" type="url" placeholder="https://linkedin.com/in/you" maxlength="300"></label>
+        <label>GitHub<input id="profileGithub" name="githubUrl" type="url" placeholder="https://github.com/you" maxlength="300"></label>
+        <button class="primary-btn" type="submit">Save profile</button>
+      </form>
+      <p class="utility-status" id="profileStatus" role="status">Loading your profile…</p>
+    </section>
+  </main>
+  <script src="js/app.js?v=account-host-fix-1"></script>
+</body>
+</html>
